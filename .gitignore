@@ -1,0 +1,16 @@
+# ARA 3080 — Dreamer · Floating Castles
+# Dependencies (none required at runtime; kept for local tooling)
+node_modules/
+# Logs and local data
+*.log
+npm-debug.log*
+.env
+.env.local
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+# Build / coverage artifacts (project has no build step)
+dist/
+coverage/
